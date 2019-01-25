@@ -94,6 +94,14 @@ main()
 
 ![](https://github.com/saidivyachennupati/Python-ICP/blob/master/ICP%201/Documentation/count%20output.JPG?raw=true)
 
+## REFERENCES
+
+* https://www.geeksforgeeks.org/important-differences-between-python-2-x-and-python-3-x-with-examples/
+
+* https://learntocodewith.me/programming/python/python-2-vs-python-3/
+
+* www.w3schools.com
+
 
 
 
